@@ -1,0 +1,23 @@
+# Reproducible pipeline: `dvc repro` reruns only stages whose inputs changed;
+# `dvc metrics show` / `dvc metrics diff` compare runs across commits.
+stages:
+  data:
+    cmd: python -m swsent.data --lang swa
+    deps:
+    - src/swsent/data.py
+    - src/swsent/validate.py
+    outs:
+    - data/raw/swa
+  train:
+    cmd: python -m swsent.train --lang swa
+    deps:
+    - src/swsent/train.py
+    - src/swsent/model.py
+    - src/swsent/preprocess.py
+    - data/raw/swa
+    outs:
+    - models/sentiment_swa.joblib
+    - models/reference_text_stats.csv
+    metrics:
+    - reports/metrics.json:
+        cache: false

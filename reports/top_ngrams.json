@@ -1,0 +1,53 @@
+{
+  "negative": [
+    "watu",
+    "mkoani",
+    "mauaji",
+    "polisi",
+    "kosa",
+    "sio",
+    "mtoto",
+    "amefariki",
+    "hivi",
+    "jasho",
+    "ndugai",
+    "wizi",
+    "mmoja",
+    "ila",
+    "haina"
+  ],
+  "neutral": [
+    "kama",
+    "moja",
+    "hapa",
+    "wapi",
+    "walimu",
+    "wiki",
+    "mtu",
+    "je",
+    "nini",
+    "nani",
+    "ili",
+    "nilikuwa",
+    "haya",
+    "kwenda",
+    "saa"
+  ],
+  "positive": [
+    "kwa",
+    "mungu",
+    "sana",
+    "asante",
+    "hongera",
+    "taifa",
+    "katika",
+    "wetu",
+    "akaunti",
+    "waziri",
+    "upendo",
+    "zawadi",
+    "bora",
+    "nafasi ya",
+    "kitabu"
+  ]
+}

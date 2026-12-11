@@ -1,0 +1,58 @@
+{
+  "n_reference": 374,
+  "n_current": 700,
+  "features_drifting": [
+    "unk_rate",
+    "label",
+    "n_words",
+    "confidence"
+  ],
+  "features_to_watch": [],
+  "overall_status": "drift",
+  "label_mix_reference": {
+    "neutral": 0.527,
+    "positive": 0.34,
+    "negative": 0.134
+  },
+  "label_mix_current": {
+    "neutral": 0.937,
+    "negative": 0.039,
+    "positive": 0.024
+  },
+  "unk_rate_reference": 0.2891,
+  "unk_rate_current": 0.8276,
+  "features": [
+    {
+      "feature": "unk_rate",
+      "type": "numeric",
+      "psi": 6.1716,
+      "ref_mean": 0.2891,
+      "cur_mean": 0.8276,
+      "status": "drift"
+    },
+    {
+      "feature": "label",
+      "type": "categorical",
+      "psi": 1.1863,
+      "ref_mean": 0.5267,
+      "cur_mean": 0.9371,
+      "status": "drift"
+    },
+    {
+      "feature": "n_words",
+      "type": "numeric",
+      "psi": 0.8113,
+      "ref_mean": 17.1471,
+      "cur_mean": 12.1729,
+      "status": "drift"
+    },
+    {
+      "feature": "confidence",
+      "type": "numeric",
+      "psi": 0.5763,
+      "ref_mean": 0.4522,
+      "cur_mean": 0.4292,
+      "status": "drift"
+    }
+  ]
+}
